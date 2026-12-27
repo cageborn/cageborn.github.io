@@ -1,0 +1,104 @@
+{
+  "product": "CAGEBORN",
+  "revision": 15,
+  "version": "0.9.0",
+  "saveVersion": 7,
+  "buildId": "0.9.0+62edb67b3b",
+  "builtAt": "2026-12-27T19:21:26.371Z",
+  "sourceHash": "62edb67b3b93c8524d0c157eeb0d02d73fbb85e7fc880479a88adb5efadf78c0",
+  "appJsSha256": "cc310ad4c628fd805a61c18d72f0a8d4311a8e7d7a36ac78e5c2a7ecbc069a4d",
+  "appCssSha256": "d77941a642a5bd23ae3c5180bc2f3b87381bbc796455c5fcada705e267823ff4",
+  "runtime": {
+    "bun": "1.4.5",
+    "react": "19.2.8",
+    "reactDom": "19.2.8",
+    "typescript": "6.0.3"
+  },
+  "roster": {
+    "snapshotId": "roster-72e3b5ac79b6",
+    "identities": 740,
+    "activeUfc": 286,
+    "reserves": 454,
+    "seedBoard": "ufc_media",
+    "boards": [
+      {
+        "id": "ufc_meta",
+        "sourceAsOf": "2026-11-21",
+        "checkedAt": "2026-12-04",
+        "pageLabel": "LAST UPDATED: SATURDAY, NOV. 21"
+      },
+      {
+        "id": "ufc_media",
+        "sourceAsOf": "2026-11-24",
+        "checkedAt": "2026-12-04",
+        "pageLabel": "LAST UPDATED: TUESDAY, NOV. 24"
+      }
+    ]
+  },
+  "historicalArchive": {
+    "source": "https://ufcstats.com",
+    "cutoff": "2026-11-24",
+    "fighterCount": 676,
+    "fightCount": 3907,
+    "inputCommit": "35c0f2295ca3988d81a88d09fb6a0946b1b3e5f1"
+  },
+  "presentation": {
+    "portraits": 740,
+    "vectorMasters": 0,
+    "flags": 89,
+    "birthplaceFallbacks": 38,
+    "hosted": "lossless WebP",
+    "offline": "embedded lossless WebP",
+    "walkout": false
+  },
+  "rights": {
+    "status": "PENDING — not cleared for public distribution",
+    "items": [
+      {
+        "asset": "UFC event names",
+        "status": "unverified",
+        "note": "the title no longer uses the word Octagon; event names are still used without a licence on record"
+      },
+      {
+        "asset": "Real athlete names and records",
+        "status": "unverified",
+        "note": "factual data with sources; no publicity/licence agreement on record"
+      },
+      {
+        "asset": "Generated athlete likeness illustrations",
+        "status": "unverified",
+        "note": "740 SVG masters; photo and publicity clearance pending for public use"
+      },
+      {
+        "asset": "Key art TLR_Tunel_KeyArt.webp",
+        "status": "included — supplied by Mert package, rights holder not recorded"
+      },
+      {
+        "asset": "CAGEBORN logo",
+        "status": "supplied by Mert, 27 December 2026"
+      },
+      {
+        "asset": "Announcer voice (Turkish)",
+        "status": "made by Mert with Suno, 27 December 2026; the licence follows his Suno plan"
+      },
+      {
+        "asset": "Sound effects",
+        "status": "generated in code (WebAudio), off until opted in"
+      },
+      {
+        "asset": "CineCode walkout and generated sound",
+        "status": "not included"
+      },
+      {
+        "asset": "Font tlr-display.woff (DejaVu)",
+        "status": "licence file shipped (DEJAVU_LICENSE.txt)"
+      }
+    ]
+  },
+  "outputs": {
+    "hosted": "dist/index.html",
+    "offline": "release/OCTAGON_OYNA.html"
+  },
+  "offlineSha256": "8290caf9bcf6d925178608fdd036a7bf137aca3d379336176e1d407ff817edc8",
+  "hostedIndexSha256": "a968316ba518db7dda79b2dc4a83a3c3db5b9c3ccce75733587c47f329bc4941"
+}

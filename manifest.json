@@ -1,13 +1,13 @@
 {
   "product": "CAGEBORN",
-  "revision": 19,
+  "revision": 20,
   "version": "0.9.0",
   "saveVersion": 7,
-  "buildId": "0.9.0+7e09597635",
-  "builtAt": "2026-12-29T11:55:22.410Z",
-  "sourceHash": "7e095976354f06f2de03919a20eb867473b246f4247d11af8483c2e28f6d323a",
-  "appJsSha256": "cdcc88f423c11f0449995364a0bd6e76b828d151c83a491388c001b8d2606fec",
-  "appCssSha256": "c4a9c6ccf714644952a9fac883d465483d7c62c2fd4e9fc4e1f44fe2f81f1e83",
+  "buildId": "0.9.0+03279032fe",
+  "builtAt": "2026-12-31T07:21:59.643Z",
+  "sourceHash": "03279032fe4195fb847e152f4c987e0e8ba083aaa5f1dafd183e3a97e88563ee",
+  "appJsSha256": "61ef699bad4ce48a3cb35bd39c20eb69274251967df82d0c3cf2d280adf0649c",
+  "appCssSha256": "fb6f9d77f2ec9a5587f38674c377902300bd3903c8f71ab2d000ac30cfa7f6c1",
   "runtime": {
     "bun": "1.4.5",
     "react": "19.2.8",
@@ -99,6 +99,6 @@
     "hosted": "dist/index.html",
     "offline": "release/OCTAGON_OYNA.html"
   },
-  "offlineSha256": "fa63c008792c89058f75aecf4464e6afe3feb9f4b99622dee3a41d1f214fd14e",
-  "hostedIndexSha256": "dfbea4790723a5953c28d94832a2d9c9af3c0cc73a56071ab17408901889431c"
+  "offlineSha256": "9fc7be2638742f27cb77e79a4716c9f7c32f1bb4dddb999d61ff35fd5fe23022",
+  "hostedIndexSha256": "45c1f1bd844988d81b3282c11f193dee729c352b96a56b67963ebb13bbb874b8"
 }
